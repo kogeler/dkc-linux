@@ -33,7 +33,7 @@
  	depends on X86_32
 --- a/arch/x86/Makefile
 +++ b/arch/x86/Makefile
-@@ -73,9 +73,11 @@
+@@ -74,9 +74,11 @@
  #
  #    https://gcc.gnu.org/bugzilla/show_bug.cgi?id=53383
  #
@@ -47,7 +47,7 @@
  
  # The target.json file is not available when invoking rustc-option, so use the
  # built-in target when checking whether flags are supported instead.
-@@ -168,9 +170,24 @@
+@@ -169,9 +171,24 @@
          # generate_rust_target.rs handles Rust APX gating.
          KBUILD_RUSTFLAGS += -Ctarget-cpu=native
  else

@@ -970,9 +970,11 @@ esac
         "debian/templates/headers.tests-control.in",
         [
             OneOf(
+                # The anchor ends at the renamed package: Debian appends other
+                # test dependencies to this line (`, make` since 7.3.7-1).
                 (
-                    "Depends: linux-headers-@abiname@@localversion@\n",
-                    "Depends: dkc-linux-headers-@abiname@@localversion@\n",
+                    "Depends: linux-headers-@abiname@@localversion@",
+                    "Depends: dkc-linux-headers-@abiname@@localversion@",
                 ),
                 # Older generations derive the test dependency from the renamed
                 # generated package instead of naming it in the template.

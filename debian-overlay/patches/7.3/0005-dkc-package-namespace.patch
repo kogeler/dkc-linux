@@ -337,8 +337,8 @@
  Architecture: @arch@
  Restrictions: skip-not-installable, superficial
  Features: test-name=headers-kbuild@localversion@
--Depends: linux-headers-@abiname@@localversion@
-+Depends: dkc-linux-headers-@abiname@@localversion@
+-Depends: linux-headers-@abiname@@localversion@, make
++Depends: dkc-linux-headers-@abiname@@localversion@, make
 --- a/debian/templates/headers.meta.maintscript.in
 +++ b/debian/templates/headers.meta.maintscript.in
 @@ -1 +1 @@

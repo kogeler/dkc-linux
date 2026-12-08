@@ -32,6 +32,14 @@ cutting a version are in [Maintaining this file](#maintaining-this-file).
   group. Site builds now need complete Git history. See
   [docs/SITE.md](docs/SITE.md#search-engines).
 
+### Fixed
+
+- Debian `linux` 7.3.7-1 and later build again. Those uploads add `make` to the
+  headers test dependencies, which stopped the overlay before any build. The
+  overlay now renames only the headers package on that line, so dependencies
+  Debian adds there later do not stop the build. See
+  [debian-overlay/README.md](debian-overlay/README.md).
+
 ## 0.4.0 - 2026-11-12
 
 ### Added
