@@ -14,7 +14,7 @@
  
 --- a/debian/config/config
 +++ b/debian/config/config
-@@ -6348,7 +6348,9 @@
+@@ -6346,7 +6346,9 @@
  CONFIG_MODULE_FORCE_UNLOAD=y
  # CONFIG_MODVERSIONS is not set
  # CONFIG_MODULE_SRCVERSION_ALL is not set
@@ -25,7 +25,7 @@
  #. Signature validation is a run-time option
  # CONFIG_MODULE_SIG_FORCE is not set
  CONFIG_MODULE_SIG_ALL=y
-@@ -7602,11 +7604,11 @@
+@@ -7600,11 +7602,11 @@
  ##
  ## file: security/lockdown/Kconfig
  ##
